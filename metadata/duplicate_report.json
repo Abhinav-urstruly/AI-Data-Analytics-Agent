@@ -1,0 +1,38 @@
+{
+    "ball_by_ball.csv": {
+        "duplicate_rows": 0
+    },
+    "ball_by_ball_ipl.csv": {
+        "duplicate_rows": 0
+    },
+    "ball_by_ball_odi_men.csv": {
+        "duplicate_rows": 0
+    },
+    "ball_by_ball_odi_women.csv": {
+        "duplicate_rows": 0
+    },
+    "ball_by_ball_t20_men.csv": {
+        "duplicate_rows": 0
+    },
+    "ball_by_ball_t20_women.csv": {
+        "duplicate_rows": 0
+    },
+    "ball_by_ball_test_men.csv": {
+        "duplicate_rows": 0
+    },
+    "ball_by_ball_test_women.csv": {
+        "duplicate_rows": 0
+    },
+    "cricket_columns.csv": {
+        "duplicate_rows": 0
+    },
+    "match_info.csv": {
+        "duplicate_rows": 0
+    },
+    "match_players.csv": {
+        "duplicate_rows": 0
+    },
+    "people.csv": {
+        "duplicate_rows": 0
+    }
+}

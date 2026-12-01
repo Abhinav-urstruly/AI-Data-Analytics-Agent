@@ -1,0 +1,18 @@
+{
+    "fact_tables": [
+        "ball_by_ball"
+    ],
+    "dimension_tables": [
+        "match_info",
+        "people"
+    ],
+    "bridge_tables": [
+        "match_players"
+    ],
+    "metadata_tables": [
+        "cricket_columns"
+    ],
+    "relationships": {
+        "strong_relationships": []
+    }
+}

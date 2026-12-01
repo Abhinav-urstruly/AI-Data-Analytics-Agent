@@ -1,0 +1,2990 @@
+[
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "match_id",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 11252,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "season",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 51,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "start_date",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 5139,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "venue",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 605,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "innings",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 8,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "ball",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2056,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "batting_team",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 131,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "bowling_team",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 131,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "striker",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 8108,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "non_striker",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 7923,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "bowler",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 6052,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "runs_off_bat",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 9,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "extras",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 8,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "wides",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 5,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "noballs",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 5,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "byes",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 5,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "legbyes",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 5,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "penalty",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "wicket_type",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 14,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "player_dismissed",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 7696,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "other_wicket_type",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 6,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "other_player_dismissed",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 11,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "match_type",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 4,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "over_no",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 249,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "delivery_in_over",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 21,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "actual_delivery",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1557,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "non_boundary",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "fielder_1",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 6554,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "fielder_2",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2413,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "fielder_3",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 97,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "gender",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_cleaned",
+        "column": "team_type",
+        "total_rows": 5107027,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "match_id",
+        "total_rows": 295732,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1243,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "season",
+        "total_rows": 295732,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 19,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "start_date",
+        "total_rows": 295732,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 947,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "venue",
+        "total_rows": 295732,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 60,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "innings",
+        "total_rows": 295732,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 6,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "ball",
+        "total_rows": 295732,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 186,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "batting_team",
+        "total_rows": 295732,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 19,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "bowling_team",
+        "total_rows": 295732,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 19,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "striker",
+        "total_rows": 295732,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 739,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "non_striker",
+        "total_rows": 295732,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 728,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "bowler",
+        "total_rows": 295732,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 578,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "runs_off_bat",
+        "total_rows": 295732,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 7,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "extras",
+        "total_rows": 295732,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 7,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "wides",
+        "total_rows": 295732,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 5,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "noballs",
+        "total_rows": 295732,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 4,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "byes",
+        "total_rows": 295732,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 4,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "legbyes",
+        "total_rows": 295732,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 5,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "penalty",
+        "total_rows": 295732,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "wicket_type",
+        "total_rows": 295732,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 11,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "player_dismissed",
+        "total_rows": 295732,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 688,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "other_wicket_type",
+        "total_rows": 295732,
+        "null_count": 295732,
+        "null_percent": 100.0,
+        "unique_values": 0,
+        "status": "unusable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "other_player_dismissed",
+        "total_rows": 295732,
+        "null_count": 295732,
+        "null_percent": 100.0,
+        "unique_values": 0,
+        "status": "unusable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "match_type",
+        "total_rows": 295732,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "over_no",
+        "total_rows": 295732,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 20,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "delivery_in_over",
+        "total_rows": 295732,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 11,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "actual_delivery",
+        "total_rows": 295732,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 123,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "non_boundary",
+        "total_rows": 295732,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "fielder_1",
+        "total_rows": 295732,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 675,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "fielder_2",
+        "total_rows": 295732,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 204,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "fielder_3",
+        "total_rows": 295732,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 13,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "gender",
+        "total_rows": 295732,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_ipl_cleaned",
+        "column": "team_type",
+        "total_rows": 295732,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "match_id",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2617,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "season",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 50,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "start_date",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2241,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "venue",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 316,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "innings",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 4,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "ball",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 475,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "batting_team",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 27,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "bowling_team",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 27,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "striker",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1940,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "non_striker",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1924,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "bowler",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1505,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "runs_off_bat",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 8,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "extras",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 7,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "wides",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 5,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "noballs",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 5,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "byes",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 4,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "legbyes",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 5,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "penalty",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "wicket_type",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 10,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "player_dismissed",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1851,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "other_wicket_type",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 3,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "other_player_dismissed",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 3,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "match_type",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "over_no",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 50,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "delivery_in_over",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 14,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "actual_delivery",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 329,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "non_boundary",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "fielder_1",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1644,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "fielder_2",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 465,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "fielder_3",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 47,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "gender",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_men_cleaned",
+        "column": "team_type",
+        "total_rows": 1388641,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "match_id",
+        "total_rows": 324744,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 620,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "season",
+        "total_rows": 324744,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 36,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "start_date",
+        "total_rows": 324744,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 557,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "venue",
+        "total_rows": 324744,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 164,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "innings",
+        "total_rows": 324744,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 4,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "ball",
+        "total_rows": 324744,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 466,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "batting_team",
+        "total_rows": 324744,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 17,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "bowling_team",
+        "total_rows": 324744,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 17,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "striker",
+        "total_rows": 324744,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 663,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "non_striker",
+        "total_rows": 324744,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 656,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "bowler",
+        "total_rows": 324744,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 503,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "runs_off_bat",
+        "total_rows": 324744,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 7,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "extras",
+        "total_rows": 324744,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 6,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "wides",
+        "total_rows": 324744,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 5,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "noballs",
+        "total_rows": 324744,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "byes",
+        "total_rows": 324744,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 4,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "legbyes",
+        "total_rows": 324744,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 5,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "penalty",
+        "total_rows": 324744,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "wicket_type",
+        "total_rows": 324744,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 11,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "player_dismissed",
+        "total_rows": 324744,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 632,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "other_wicket_type",
+        "total_rows": 324744,
+        "null_count": 324744,
+        "null_percent": 100.0,
+        "unique_values": 0,
+        "status": "unusable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "other_player_dismissed",
+        "total_rows": 324744,
+        "null_count": 324744,
+        "null_percent": 100.0,
+        "unique_values": 0,
+        "status": "unusable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "match_type",
+        "total_rows": 324744,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "over_no",
+        "total_rows": 324744,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 50,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "delivery_in_over",
+        "total_rows": 324744,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 12,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "actual_delivery",
+        "total_rows": 324744,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 310,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "non_boundary",
+        "total_rows": 324744,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "fielder_1",
+        "total_rows": 324744,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 533,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "fielder_2",
+        "total_rows": 324744,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 163,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "fielder_3",
+        "total_rows": 324744,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 6,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "gender",
+        "total_rows": 324744,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_odi_women_cleaned",
+        "column": "team_type",
+        "total_rows": 324744,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "match_id",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 3649,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "season",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 45,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "start_date",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1827,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "venue",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 337,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "innings",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 8,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "ball",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 219,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "batting_team",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 109,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "bowling_team",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 109,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "striker",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 4415,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "non_striker",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 4331,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "bowler",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 3320,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "runs_off_bat",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 8,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "extras",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 8,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "wides",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 5,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "noballs",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 3,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "byes",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 5,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "legbyes",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 5,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "penalty",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "wicket_type",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 13,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "player_dismissed",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 4141,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "other_wicket_type",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 5,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "other_player_dismissed",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 6,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "match_type",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "over_no",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 20,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "delivery_in_over",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 15,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "actual_delivery",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 136,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "non_boundary",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "fielder_1",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 3652,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "fielder_2",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1090,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "fielder_3",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 16,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "gender",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_men_cleaned",
+        "column": "team_type",
+        "total_rows": 820658,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "match_id",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2200,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "season",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 35,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "start_date",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1134,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "venue",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 305,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "innings",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 4,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "ball",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 310,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "batting_team",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 90,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "bowling_team",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 90,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "striker",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2553,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "non_striker",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2457,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "bowler",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1841,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "runs_off_bat",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 7,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "extras",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 7,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "wides",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 5,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "noballs",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 4,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "byes",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 4,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "legbyes",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 5,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "penalty",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "wicket_type",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 12,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "player_dismissed",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2399,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "other_wicket_type",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 3,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "other_player_dismissed",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 3,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "match_type",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "over_no",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 20,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "delivery_in_over",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 21,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "actual_delivery",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 139,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "non_boundary",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "fielder_1",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1863,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "fielder_2",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 835,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "fielder_3",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 17,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "gender",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_t20_women_cleaned",
+        "column": "team_type",
+        "total_rows": 499978,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "match_id",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 899,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "season",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 50,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "start_date",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 805,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "venue",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 173,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "innings",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 4,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "ball",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1902,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "batting_team",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 12,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "bowling_team",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 12,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "striker",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1064,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "non_striker",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1062,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "bowler",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 794,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "runs_off_bat",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 9,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "extras",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 7,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "wides",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 5,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "noballs",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 4,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "byes",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 4,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "legbyes",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 5,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "penalty",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "wicket_type",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 12,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "player_dismissed",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1052,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "other_wicket_type",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "other_player_dismissed",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "match_type",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "over_no",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 249,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "delivery_in_over",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 10,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "actual_delivery",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1535,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "non_boundary",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "fielder_1",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 934,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "fielder_2",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 152,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "fielder_3",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 15,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "gender",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_men_cleaned",
+        "column": "team_type",
+        "total_rows": 1730523,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "match_id",
+        "total_rows": 46751,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 24,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "season",
+        "total_rows": 46751,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 20,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "start_date",
+        "total_rows": 46751,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 24,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "venue",
+        "total_rows": 46751,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 20,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "innings",
+        "total_rows": 46751,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 4,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "ball",
+        "total_rows": 46751,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1102,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "batting_team",
+        "total_rows": 46751,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 4,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "bowling_team",
+        "total_rows": 46751,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 4,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "striker",
+        "total_rows": 46751,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 155,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "non_striker",
+        "total_rows": 46751,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 153,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "bowler",
+        "total_rows": 46751,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 114,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "runs_off_bat",
+        "total_rows": 46751,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 7,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "extras",
+        "total_rows": 46751,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 6,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "wides",
+        "total_rows": 46751,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 4,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "noballs",
+        "total_rows": 46751,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "byes",
+        "total_rows": 46751,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 4,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "legbyes",
+        "total_rows": 46751,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 4,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "penalty",
+        "total_rows": 46751,
+        "null_count": 46751,
+        "null_percent": 100.0,
+        "unique_values": 0,
+        "status": "unusable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "wicket_type",
+        "total_rows": 46751,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 7,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "player_dismissed",
+        "total_rows": 46751,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 145,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "other_wicket_type",
+        "total_rows": 46751,
+        "null_count": 46751,
+        "null_percent": 100.0,
+        "unique_values": 0,
+        "status": "unusable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "other_player_dismissed",
+        "total_rows": 46751,
+        "null_count": 46751,
+        "null_percent": 100.0,
+        "unique_values": 0,
+        "status": "unusable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "match_type",
+        "total_rows": 46751,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "over_no",
+        "total_rows": 46751,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 166,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "delivery_in_over",
+        "total_rows": 46751,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 8,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "actual_delivery",
+        "total_rows": 46751,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 996,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "non_boundary",
+        "total_rows": 46751,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "fielder_1",
+        "total_rows": 46751,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 97,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "fielder_2",
+        "total_rows": 46751,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 9,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "fielder_3",
+        "total_rows": 46751,
+        "null_count": 46751,
+        "null_percent": 100.0,
+        "unique_values": 0,
+        "status": "unusable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "gender",
+        "total_rows": 46751,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "ball_by_ball_test_women_cleaned",
+        "column": "team_type",
+        "total_rows": 46751,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "cricket_columns_cleaned",
+        "column": "table",
+        "total_rows": 104,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 4,
+        "status": "usable"
+    },
+    {
+        "table": "cricket_columns_cleaned",
+        "column": "column",
+        "total_rows": 104,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 95,
+        "status": "usable"
+    },
+    {
+        "table": "cricket_columns_cleaned",
+        "column": "description",
+        "total_rows": 104,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 103,
+        "status": "usable"
+    },
+    {
+        "table": "cricket_columns_cleaned",
+        "column": "source",
+        "total_rows": 104,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "match_id",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 11252,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "match_type",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 4,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "team1",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 129,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "team2",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 128,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "team1_icc_type",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 4,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "team2_icc_type",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 4,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "gender",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "season",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 51,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "start_date",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 5139,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "venue",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 382,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "city",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 273,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "event",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1031,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "match_number",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 142,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "toss_winner",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 129,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "toss_decision",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "winner",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 125,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "winner_runs",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 321,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "winner_wickets",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 10,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "player_of_match1",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2637,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "umpire1",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 642,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "umpire2",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 649,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "tv_umpire1",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 389,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "reserve_umpire1",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 857,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "match_referee",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 187,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "outcome",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 4,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "method",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 3,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "eliminator",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 41,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "bowl_out",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 3,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "winner_innings",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "super_over",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 4,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "declared",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 8,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "overs",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "target_overs",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 111,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "target_runs",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 407,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "match_type_number",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 4891,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "team_type",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "balls_per_over",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "toss_uncontested",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "player_of_match2",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 22,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "umpire3",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 12,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "umpire4",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "tv_umpire2",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 3,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "reserve_umpire2",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 9,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "end_date",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 5187,
+        "status": "usable"
+    },
+    {
+        "table": "match_info_cleaned",
+        "column": "match_dates",
+        "total_rows": 11252,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 5618,
+        "status": "usable"
+    },
+    {
+        "table": "match_players_cleaned",
+        "column": "match_id",
+        "total_rows": 298011,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 11252,
+        "status": "usable"
+    },
+    {
+        "table": "match_players_cleaned",
+        "column": "person_name",
+        "total_rows": 298011,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 9817,
+        "status": "usable"
+    },
+    {
+        "table": "match_players_cleaned",
+        "column": "identifier",
+        "total_rows": 298011,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 9877,
+        "status": "usable"
+    },
+    {
+        "table": "match_players_cleaned",
+        "column": "team",
+        "total_rows": 298011,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 132,
+        "status": "usable"
+    },
+    {
+        "table": "match_players_cleaned",
+        "column": "role",
+        "total_rows": 298011,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 10,
+        "status": "usable"
+    },
+    {
+        "table": "people_cleaned",
+        "column": "identifier",
+        "total_rows": 18698,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 18698,
+        "status": "usable"
+    },
+    {
+        "table": "people_cleaned",
+        "column": "name",
+        "total_rows": 18698,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 18381,
+        "status": "usable"
+    },
+    {
+        "table": "people_cleaned",
+        "column": "unique_name",
+        "total_rows": 18698,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 18698,
+        "status": "usable"
+    },
+    {
+        "table": "people_cleaned",
+        "column": "key_bcci",
+        "total_rows": 18698,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1322,
+        "status": "usable"
+    },
+    {
+        "table": "people_cleaned",
+        "column": "key_bcci_2",
+        "total_rows": 18698,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 9,
+        "status": "usable"
+    },
+    {
+        "table": "people_cleaned",
+        "column": "key_bigbash",
+        "total_rows": 18698,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 297,
+        "status": "usable"
+    },
+    {
+        "table": "people_cleaned",
+        "column": "key_cricbuzz",
+        "total_rows": 18698,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 51,
+        "status": "usable"
+    },
+    {
+        "table": "people_cleaned",
+        "column": "key_cricheroes",
+        "total_rows": 18698,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 111,
+        "status": "usable"
+    },
+    {
+        "table": "people_cleaned",
+        "column": "key_crichq",
+        "total_rows": 18698,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 25,
+        "status": "usable"
+    },
+    {
+        "table": "people_cleaned",
+        "column": "key_cricinfo",
+        "total_rows": 18698,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 18653,
+        "status": "usable"
+    },
+    {
+        "table": "people_cleaned",
+        "column": "key_cricinfo_2",
+        "total_rows": 18698,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 105,
+        "status": "usable"
+    },
+    {
+        "table": "people_cleaned",
+        "column": "key_cricinfo_3",
+        "total_rows": 18698,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "people_cleaned",
+        "column": "key_cricingif",
+        "total_rows": 18698,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 131,
+        "status": "usable"
+    },
+    {
+        "table": "people_cleaned",
+        "column": "key_cricketarchive",
+        "total_rows": 18698,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 4509,
+        "status": "usable"
+    },
+    {
+        "table": "people_cleaned",
+        "column": "key_cricketarchive_2",
+        "total_rows": 18698,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "people_cleaned",
+        "column": "key_cricketworld",
+        "total_rows": 18698,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 127,
+        "status": "usable"
+    },
+    {
+        "table": "people_cleaned",
+        "column": "key_nvplay",
+        "total_rows": 18698,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1143,
+        "status": "usable"
+    },
+    {
+        "table": "people_cleaned",
+        "column": "key_nvplay_2",
+        "total_rows": 18698,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 37,
+        "status": "usable"
+    },
+    {
+        "table": "people_cleaned",
+        "column": "key_opta",
+        "total_rows": 18698,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 67,
+        "status": "usable"
+    },
+    {
+        "table": "people_cleaned",
+        "column": "key_opta_2",
+        "total_rows": 18698,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 1,
+        "status": "usable"
+    },
+    {
+        "table": "people_cleaned",
+        "column": "key_pulse",
+        "total_rows": 18698,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 2011,
+        "status": "usable"
+    },
+    {
+        "table": "people_cleaned",
+        "column": "key_pulse_2",
+        "total_rows": 18698,
+        "null_count": 0,
+        "null_percent": 0.0,
+        "unique_values": 13,
+        "status": "usable"
+    }
+]

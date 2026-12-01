@@ -1,0 +1,32 @@
+{
+    "table_name": "cricket_columns",
+    "row_count": 104,
+    "column_count": 4,
+    "columns": [
+        {
+            "column": "table",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 4
+        },
+        {
+            "column": "column",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 95
+        },
+        {
+            "column": "description",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 103
+        },
+        {
+            "column": "source",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 2
+        }
+    ],
+    "primary_key_candidates": []
+}

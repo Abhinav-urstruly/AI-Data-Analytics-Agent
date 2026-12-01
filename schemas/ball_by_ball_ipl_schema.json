@@ -1,0 +1,200 @@
+{
+    "table_name": "ball_by_ball_ipl",
+    "row_count": 295732,
+    "column_count": 32,
+    "columns": [
+        {
+            "column": "match_id",
+            "dtype": "int64",
+            "null_count": 0,
+            "unique_count": 1243
+        },
+        {
+            "column": "season",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 19
+        },
+        {
+            "column": "start_date",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 947
+        },
+        {
+            "column": "venue",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 60
+        },
+        {
+            "column": "innings",
+            "dtype": "int64",
+            "null_count": 0,
+            "unique_count": 6
+        },
+        {
+            "column": "ball",
+            "dtype": "float64",
+            "null_count": 0,
+            "unique_count": 186
+        },
+        {
+            "column": "batting_team",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 19
+        },
+        {
+            "column": "bowling_team",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 19
+        },
+        {
+            "column": "striker",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 739
+        },
+        {
+            "column": "non_striker",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 728
+        },
+        {
+            "column": "bowler",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 578
+        },
+        {
+            "column": "runs_off_bat",
+            "dtype": "int64",
+            "null_count": 0,
+            "unique_count": 7
+        },
+        {
+            "column": "extras",
+            "dtype": "int64",
+            "null_count": 0,
+            "unique_count": 7
+        },
+        {
+            "column": "wides",
+            "dtype": "float64",
+            "null_count": 285856,
+            "unique_count": 5
+        },
+        {
+            "column": "noballs",
+            "dtype": "float64",
+            "null_count": 294506,
+            "unique_count": 4
+        },
+        {
+            "column": "byes",
+            "dtype": "float64",
+            "null_count": 294987,
+            "unique_count": 4
+        },
+        {
+            "column": "legbyes",
+            "dtype": "float64",
+            "null_count": 291326,
+            "unique_count": 5
+        },
+        {
+            "column": "penalty",
+            "dtype": "float64",
+            "null_count": 295730,
+            "unique_count": 1
+        },
+        {
+            "column": "wicket_type",
+            "dtype": "str",
+            "null_count": 281027,
+            "unique_count": 10
+        },
+        {
+            "column": "player_dismissed",
+            "dtype": "str",
+            "null_count": 281027,
+            "unique_count": 687
+        },
+        {
+            "column": "other_wicket_type",
+            "dtype": "float64",
+            "null_count": 295732,
+            "unique_count": 0
+        },
+        {
+            "column": "other_player_dismissed",
+            "dtype": "float64",
+            "null_count": 295732,
+            "unique_count": 0
+        },
+        {
+            "column": "match_type",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 1
+        },
+        {
+            "column": "over_no",
+            "dtype": "int64",
+            "null_count": 0,
+            "unique_count": 20
+        },
+        {
+            "column": "delivery_in_over",
+            "dtype": "int64",
+            "null_count": 0,
+            "unique_count": 11
+        },
+        {
+            "column": "actual_delivery",
+            "dtype": "float64",
+            "null_count": 0,
+            "unique_count": 123
+        },
+        {
+            "column": "non_boundary",
+            "dtype": "object",
+            "null_count": 295703,
+            "unique_count": 1
+        },
+        {
+            "column": "fielder_1",
+            "dtype": "str",
+            "null_count": 285011,
+            "unique_count": 674
+        },
+        {
+            "column": "fielder_2",
+            "dtype": "str",
+            "null_count": 295200,
+            "unique_count": 203
+        },
+        {
+            "column": "fielder_3",
+            "dtype": "str",
+            "null_count": 295719,
+            "unique_count": 12
+        },
+        {
+            "column": "gender",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 1
+        },
+        {
+            "column": "team_type",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 1
+        }
+    ],
+    "primary_key_candidates": []
+}

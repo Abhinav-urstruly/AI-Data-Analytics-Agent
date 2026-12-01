@@ -1,0 +1,280 @@
+{
+    "table_name": "match_info",
+    "row_count": 11252,
+    "column_count": 45,
+    "columns": [
+        {
+            "column": "match_id",
+            "dtype": "int64",
+            "null_count": 0,
+            "unique_count": 11252
+        },
+        {
+            "column": "match_type",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 4
+        },
+        {
+            "column": "team1",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 129
+        },
+        {
+            "column": "team2",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 128
+        },
+        {
+            "column": "team1_icc_type",
+            "dtype": "str",
+            "null_count": 1243,
+            "unique_count": 3
+        },
+        {
+            "column": "team2_icc_type",
+            "dtype": "str",
+            "null_count": 1243,
+            "unique_count": 3
+        },
+        {
+            "column": "gender",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 2
+        },
+        {
+            "column": "season",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 51
+        },
+        {
+            "column": "start_date",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 5139
+        },
+        {
+            "column": "venue",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 382
+        },
+        {
+            "column": "city",
+            "dtype": "str",
+            "null_count": 634,
+            "unique_count": 272
+        },
+        {
+            "column": "event",
+            "dtype": "str",
+            "null_count": 89,
+            "unique_count": 1030
+        },
+        {
+            "column": "match_number",
+            "dtype": "float64",
+            "null_count": 949,
+            "unique_count": 142
+        },
+        {
+            "column": "toss_winner",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 129
+        },
+        {
+            "column": "toss_decision",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 2
+        },
+        {
+            "column": "winner",
+            "dtype": "str",
+            "null_count": 529,
+            "unique_count": 124
+        },
+        {
+            "column": "winner_runs",
+            "dtype": "float64",
+            "null_count": 5801,
+            "unique_count": 321
+        },
+        {
+            "column": "winner_wickets",
+            "dtype": "float64",
+            "null_count": 5985,
+            "unique_count": 10
+        },
+        {
+            "column": "player_of_match1",
+            "dtype": "str",
+            "null_count": 787,
+            "unique_count": 2636
+        },
+        {
+            "column": "umpire1",
+            "dtype": "str",
+            "null_count": 441,
+            "unique_count": 641
+        },
+        {
+            "column": "umpire2",
+            "dtype": "str",
+            "null_count": 447,
+            "unique_count": 648
+        },
+        {
+            "column": "tv_umpire1",
+            "dtype": "str",
+            "null_count": 4292,
+            "unique_count": 388
+        },
+        {
+            "column": "reserve_umpire1",
+            "dtype": "str",
+            "null_count": 1578,
+            "unique_count": 856
+        },
+        {
+            "column": "match_referee",
+            "dtype": "str",
+            "null_count": 1335,
+            "unique_count": 186
+        },
+        {
+            "column": "outcome",
+            "dtype": "str",
+            "null_count": 10723,
+            "unique_count": 3
+        },
+        {
+            "column": "method",
+            "dtype": "str",
+            "null_count": 10764,
+            "unique_count": 2
+        },
+        {
+            "column": "eliminator",
+            "dtype": "str",
+            "null_count": 11180,
+            "unique_count": 40
+        },
+        {
+            "column": "bowl_out",
+            "dtype": "str",
+            "null_count": 11250,
+            "unique_count": 2
+        },
+        {
+            "column": "winner_innings",
+            "dtype": "float64",
+            "null_count": 11081,
+            "unique_count": 1
+        },
+        {
+            "column": "super_over",
+            "dtype": "str",
+            "null_count": 11180,
+            "unique_count": 3
+        },
+        {
+            "column": "declared",
+            "dtype": "str",
+            "null_count": 10794,
+            "unique_count": 7
+        },
+        {
+            "column": "overs",
+            "dtype": "float64",
+            "null_count": 923,
+            "unique_count": 2
+        },
+        {
+            "column": "target_overs",
+            "dtype": "float64",
+            "null_count": 1134,
+            "unique_count": 111
+        },
+        {
+            "column": "target_runs",
+            "dtype": "float64",
+            "null_count": 1134,
+            "unique_count": 407
+        },
+        {
+            "column": "match_type_number",
+            "dtype": "float64",
+            "null_count": 1243,
+            "unique_count": 4891
+        },
+        {
+            "column": "team_type",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 2
+        },
+        {
+            "column": "balls_per_over",
+            "dtype": "int64",
+            "null_count": 0,
+            "unique_count": 1
+        },
+        {
+            "column": "toss_uncontested",
+            "dtype": "object",
+            "null_count": 11251,
+            "unique_count": 1
+        },
+        {
+            "column": "player_of_match2",
+            "dtype": "str",
+            "null_count": 11231,
+            "unique_count": 21
+        },
+        {
+            "column": "umpire3",
+            "dtype": "str",
+            "null_count": 11241,
+            "unique_count": 11
+        },
+        {
+            "column": "umpire4",
+            "dtype": "str",
+            "null_count": 11251,
+            "unique_count": 1
+        },
+        {
+            "column": "tv_umpire2",
+            "dtype": "str",
+            "null_count": 11250,
+            "unique_count": 2
+        },
+        {
+            "column": "reserve_umpire2",
+            "dtype": "str",
+            "null_count": 11241,
+            "unique_count": 8
+        },
+        {
+            "column": "end_date",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 5187
+        },
+        {
+            "column": "match_dates",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 5618
+        }
+    ],
+    "primary_key_candidates": [
+        "match_id"
+    ]
+}

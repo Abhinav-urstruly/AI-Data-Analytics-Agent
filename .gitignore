@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+.env
+
+raw_data/
+cleaned_data/
+databases/*
+!databases/.gitkeep
+
+output/*
+!output/.gitkeep
+logs/

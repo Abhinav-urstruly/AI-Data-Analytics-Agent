@@ -1,0 +1,143 @@
+{
+    "table_name": "people",
+    "row_count": 18698,
+    "column_count": 22,
+    "columns": [
+        {
+            "column": "identifier",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 18698
+        },
+        {
+            "column": "name",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 18381
+        },
+        {
+            "column": "unique_name",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 18698
+        },
+        {
+            "column": "key_bcci",
+            "dtype": "str",
+            "null_count": 17377,
+            "unique_count": 1321
+        },
+        {
+            "column": "key_bcci_2",
+            "dtype": "str",
+            "null_count": 18690,
+            "unique_count": 8
+        },
+        {
+            "column": "key_bigbash",
+            "dtype": "float64",
+            "null_count": 18402,
+            "unique_count": 296
+        },
+        {
+            "column": "key_cricbuzz",
+            "dtype": "float64",
+            "null_count": 18648,
+            "unique_count": 50
+        },
+        {
+            "column": "key_cricheroes",
+            "dtype": "float64",
+            "null_count": 18587,
+            "unique_count": 111
+        },
+        {
+            "column": "key_crichq",
+            "dtype": "float64",
+            "null_count": 18674,
+            "unique_count": 24
+        },
+        {
+            "column": "key_cricinfo",
+            "dtype": "float64",
+            "null_count": 45,
+            "unique_count": 18653
+        },
+        {
+            "column": "key_cricinfo_2",
+            "dtype": "float64",
+            "null_count": 18594,
+            "unique_count": 104
+        },
+        {
+            "column": "key_cricinfo_3",
+            "dtype": "float64",
+            "null_count": 18697,
+            "unique_count": 1
+        },
+        {
+            "column": "key_cricingif",
+            "dtype": "float64",
+            "null_count": 18568,
+            "unique_count": 130
+        },
+        {
+            "column": "key_cricketarchive",
+            "dtype": "float64",
+            "null_count": 14190,
+            "unique_count": 4508
+        },
+        {
+            "column": "key_cricketarchive_2",
+            "dtype": "float64",
+            "null_count": 18697,
+            "unique_count": 1
+        },
+        {
+            "column": "key_cricketworld",
+            "dtype": "float64",
+            "null_count": 18571,
+            "unique_count": 127
+        },
+        {
+            "column": "key_nvplay",
+            "dtype": "str",
+            "null_count": 17556,
+            "unique_count": 1142
+        },
+        {
+            "column": "key_nvplay_2",
+            "dtype": "str",
+            "null_count": 18662,
+            "unique_count": 36
+        },
+        {
+            "column": "key_opta",
+            "dtype": "float64",
+            "null_count": 18631,
+            "unique_count": 67
+        },
+        {
+            "column": "key_opta_2",
+            "dtype": "float64",
+            "null_count": 18697,
+            "unique_count": 1
+        },
+        {
+            "column": "key_pulse",
+            "dtype": "float64",
+            "null_count": 16688,
+            "unique_count": 2010
+        },
+        {
+            "column": "key_pulse_2",
+            "dtype": "float64",
+            "null_count": 18685,
+            "unique_count": 13
+        }
+    ],
+    "primary_key_candidates": [
+        "identifier",
+        "unique_name"
+    ]
+}

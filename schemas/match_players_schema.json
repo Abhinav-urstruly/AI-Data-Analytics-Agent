@@ -1,0 +1,38 @@
+{
+    "table_name": "match_players",
+    "row_count": 298011,
+    "column_count": 5,
+    "columns": [
+        {
+            "column": "match_id",
+            "dtype": "int64",
+            "null_count": 0,
+            "unique_count": 11252
+        },
+        {
+            "column": "person_name",
+            "dtype": "str",
+            "null_count": 0,
+            "unique_count": 9817
+        },
+        {
+            "column": "identifier",
+            "dtype": "str",
+            "null_count": 5,
+            "unique_count": 9876
+        },
+        {
+            "column": "team",
+            "dtype": "str",
+            "null_count": 49743,
+            "unique_count": 131
+        },
+        {
+            "column": "role",
+            "dtype": "str",
+            "null_count": 1561,
+            "unique_count": 9
+        }
+    ],
+    "primary_key_candidates": []
+}

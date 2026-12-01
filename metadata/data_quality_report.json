@@ -1,0 +1,74 @@
+{
+    "ball_by_ball.csv": {
+        "rows": 5107027,
+        "columns": 32,
+        "missing_values": 65742130,
+        "duplicate_rows": 0
+    },
+    "ball_by_ball_ipl.csv": {
+        "rows": 295732,
+        "columns": 32,
+        "missing_values": 3787556,
+        "duplicate_rows": 0
+    },
+    "ball_by_ball_odi_men.csv": {
+        "rows": 1388641,
+        "columns": 32,
+        "missing_values": 17896504,
+        "duplicate_rows": 0
+    },
+    "ball_by_ball_odi_women.csv": {
+        "rows": 324744,
+        "columns": 32,
+        "missing_values": 4185245,
+        "duplicate_rows": 0
+    },
+    "ball_by_ball_t20_men.csv": {
+        "rows": 820658,
+        "columns": 32,
+        "missing_values": 10490640,
+        "duplicate_rows": 0
+    },
+    "ball_by_ball_t20_women.csv": {
+        "rows": 499978,
+        "columns": 32,
+        "missing_values": 6388322,
+        "duplicate_rows": 0
+    },
+    "ball_by_ball_test_men.csv": {
+        "rows": 1730523,
+        "columns": 32,
+        "missing_values": 22388662,
+        "duplicate_rows": 0
+    },
+    "ball_by_ball_test_women.csv": {
+        "rows": 46751,
+        "columns": 32,
+        "missing_values": 605201,
+        "duplicate_rows": 0
+    },
+    "cricket_columns.csv": {
+        "rows": 104,
+        "columns": 4,
+        "missing_values": 0,
+        "duplicate_rows": 0
+    },
+    "match_info.csv": {
+        "rows": 11252,
+        "columns": 45,
+        "missing_values": 174224,
+        "duplicate_rows": 0
+    },
+    "match_players.csv": {
+        "rows": 298011,
+        "columns": 5,
+        "missing_values": 51309,
+        "duplicate_rows": 0
+    },
+    "people.csv": {
+        "rows": 18698,
+        "columns": 22,
+        "missing_values": 326659,
+        "duplicate_rows": 0
+    }
+}

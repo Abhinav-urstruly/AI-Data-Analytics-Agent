@@ -1,0 +1,17 @@
+{
+    "tables_found": 12,
+    "tables": [
+        "ball_by_ball",
+        "ball_by_ball_ipl",
+        "ball_by_ball_odi_men",
+        "ball_by_ball_odi_women",
+        "ball_by_ball_t20_men",
+        "ball_by_ball_t20_women",
+        "ball_by_ball_test_men",
+        "ball_by_ball_test_women",
+        "cricket_columns",
+        "match_info",
+        "match_players",
+        "people"
+    ]
+}

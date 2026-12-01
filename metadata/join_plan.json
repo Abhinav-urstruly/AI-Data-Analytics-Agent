@@ -1,0 +1,19 @@
+{
+    "joins": [
+        {
+            "parent_table": "match_info",
+            "child_table": "ball_by_ball",
+            "join_column": "match_id"
+        },
+        {
+            "parent_table": "match_info",
+            "child_table": "match_players",
+            "join_column": "match_id"
+        },
+        {
+            "parent_table": "people",
+            "child_table": "match_players",
+            "join_column": "identifier"
+        }
+    ]
+}
